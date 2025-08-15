@@ -1,0 +1,33 @@
+body {
+  background-color: #ffebcd;
+  color: #a0522d;
+}
+
+.container {
+  text-align: center;
+  margin-top: 50px;
+  color: #a0522d;
+}
+
+button {
+  margin: 10px;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  color: #a0522d;
+  background-color: #ffdead;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
+
+.selected {
+  background-color: #f9c06c;
+  border: none;
+}
+
+.correct {
+  background-color: #a3e9a4;
+}
